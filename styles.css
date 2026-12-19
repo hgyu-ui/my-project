@@ -167,9 +167,9 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
   .mockup-nav {
     position: absolute;
     z-index: 10;
-    top: 3.3%;
-    left: 18%;
-    right: 1.5%;
+    top: 0.15%;
+    left: 19%;
+    right: 2%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -192,6 +192,14 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
     display: block;
     background: transparent;
   }
+  .mockup-hotspot {
+    position: absolute;
+    z-index: 12;
+    display: block;
+  }
+  .mockup-hotspot.hero-ticket { left: 2.5%; top: 13.2%; width: 17.5%; height: 2.1%; }
+  .mockup-hotspot.tickets-buy { left: 32.5%; top: 64.0%; width: 36%; height: 3.2%; }
+  .mockup-hotspot.cta-buy { right: 8.5%; top: 85.6%; width: 20%; height: 3.0%; }
 }
 
 @media (max-width: 900px) {

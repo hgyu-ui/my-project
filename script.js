@@ -16,10 +16,14 @@ nav?.querySelectorAll("a").forEach((link) => {
 
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener("click", (event) => {
-    const target = document.querySelector(link.getAttribute("href"));
+    const href = link.getAttribute("href");
+    const target = href ? document.querySelector(href) : null;
     if (!target) return;
     event.preventDefault();
     target.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (history.replaceState) history.replaceState(null, "", href);
+    nav?.classList.remove("open");
+    menuToggle?.setAttribute("aria-expanded", "false");
   });
 });
 
