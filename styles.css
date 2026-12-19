@@ -14,6 +14,9 @@ html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; background: var(--black); color: var(--white); font-family: var(--text); }
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
+
+.desktop-mockup { display: none; }
+.mockup-nav { display: none; }
 .header {
   position: absolute; z-index: 30; top: 0; left: 50%;
   width: min(1160px, calc(100% - 48px)); height: 74px;
@@ -148,6 +151,41 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
 .sponsor-grid { display: grid; grid-template-columns: repeat(6, 1fr); align-items: center; gap: 18px; min-height: 90px; text-align: center; font: 700 17px var(--display); }
 .sponsor-grid img { max-height: 62px; margin: auto; filter: brightness(0) invert(1); }
 .sponsor-grid .pmk { font-size: 26px; border: 1px solid #fff; border-radius: 50%; padding: 8px 3px; }
+
+@media (min-width: 901px) {
+  body { min-width: 901px; background: #161616; }
+  body > .header, body > main { display: none; }
+  .desktop-mockup {
+    display: block;
+    position: relative;
+    width: min(1360px, 100%);
+    margin: 0 auto;
+    background: #161616;
+  }
+  .desktop-mockup > img { width: 100%; height: auto; }
+  .mockup-nav {
+    position: absolute;
+    z-index: 10;
+    top: 18px;
+    right: 6%;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    min-height: 30px;
+    color: #fff;
+    font: 800 9px var(--text);
+    text-transform: uppercase;
+  }
+  .mockup-nav a { padding: 8px 0; }
+  .mockup-nav a:last-child {
+    min-height: 24px;
+    display: grid;
+    place-items: center;
+    padding: 0 10px;
+    background: var(--yellow);
+    color: #111;
+  }
+}
 
 @media (max-width: 900px) {
   .header { width: calc(100% - 32px); height: 64px; }
