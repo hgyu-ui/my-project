@@ -167,26 +167,30 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
   .mockup-nav {
     position: absolute;
     z-index: 10;
-    top: 31px;
-    right: 3.5%;
+    top: 3.3%;
+    left: 18%;
+    right: 1.5%;
     display: flex;
     align-items: center;
-    gap: clamp(14px, 1.8vw, 28px);
-    min-height: 30px;
-    color: #fff;
-    font: 800 clamp(8px, .72vw, 11px) var(--text);
-    text-transform: uppercase;
+    justify-content: space-between;
+    min-height: 36px;
   }
-  .mockup-nav a { padding: 8px 2px; white-space: nowrap; }
-  .mockup-nav a:hover { color: var(--yellow); }
+  .mockup-nav a {
+    height: 36px;
+    display: block;
+    color: transparent;
+    font-size: 0;
+  }
+  .mockup-nav a:nth-child(1) { width: 13%; }
+  .mockup-nav a:nth-child(2) { width: 8%; }
+  .mockup-nav a:nth-child(3) { width: 10%; }
+  .mockup-nav a:nth-child(4) { width: 10%; }
+  .mockup-nav a:nth-child(5) { width: 8%; }
   .mockup-nav .mockup-buy {
-    min-height: 30px;
-    display: grid;
-    place-items: center;
-    padding: 0 12px;
-    background: var(--yellow);
-    color: #111;
-    clip-path: polygon(7px 0,100% 0,100% calc(100% - 7px),calc(100% - 7px) 100%,0 100%,0 7px);
+    width: 16%;
+    height: 34px;
+    display: block;
+    background: transparent;
   }
 }
 
