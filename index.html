@@ -9,18 +9,42 @@
   <meta http-equiv="Expires" content="0">
   <meta name="description" content="РОК ФЕСТИВАЛЬ ПОПІЛ — 25-27 червня">
   <title>ПОПІЛ — Рок-фестиваль</title>
+  <script>
+    function jumpToSection(id) {
+      var positions = {
+        "mock-about": 18.32,
+        "mock-artists": 38.32,
+        "mock-program": 44.97,
+        "mock-tickets": 59.40,
+        "mock-zones": 67.05,
+        "mock-faq": 75.00,
+        "mock-contacts": 88.52
+      };
+      var page = document.querySelector(".desktop-mockup");
+      var position = positions[id];
+      if (window.innerWidth >= 901 && page && position) {
+        window.scrollTo({ top: page.offsetHeight * position / 100, behavior: "smooth" });
+      } else {
+        var target = document.getElementById(id) || document.querySelector("#" + id);
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", "#" + id);
+      }
+    }
+  </script>
   <link rel="stylesheet" href="styles.css?v=90d5a63">
   <script src="script.js?v=90d5a63" defer></script>
 </head>
 <body>
   <div class="desktop-mockup">
     <nav class="mockup-nav" aria-label="Навігація по макету">
-      <a href="#mock-about">Про фестиваль</a>
-      <a href="#mock-artists">Артисти</a>
-      <a href="#mock-tickets">Квитки</a>
-      <a href="#mock-program">Програма</a>
-      <a href="#mock-contacts">Контакти</a>
-      <a href="#mock-tickets" class="mockup-buy">Купити квиток</a>
+      <a href="#mock-about" onclick="jumpToSection('mock-about'); return false;">Про фестиваль</a>
+      <a href="#mock-artists" onclick="jumpToSection('mock-artists'); return false;">Артисти</a>
+      <a href="#mock-tickets" onclick="jumpToSection('mock-tickets'); return false;">Квитки</a>
+      <a href="#mock-program" onclick="jumpToSection('mock-program'); return false;">Програма</a>
+      <a href="#mock-contacts" onclick="jumpToSection('mock-contacts'); return false;">Контакти</a>
+      <a href="#mock-tickets" class="mockup-buy" onclick="jumpToSection('mock-tickets'); return false;">Купити квиток</a>
     </nav>
     <img src="assets/festival-mockup.jpg?v=nav1" width="2720" height="9068" alt="Макет фестивалю ПОПІЛ">
     <span class="mockup-anchor" id="mock-about" style="top:18.32%"></span>
@@ -30,9 +54,9 @@
     <span class="mockup-anchor" id="mock-zones" style="top:67.05%"></span>
     <span class="mockup-anchor" id="mock-faq" style="top:75.00%"></span>
     <span class="mockup-anchor" id="mock-contacts" style="top:88.52%"></span>
-    <a class="mockup-hotspot hero-ticket" href="#mock-tickets" aria-label="Купити квитки"></a>
-    <a class="mockup-hotspot tickets-buy" href="#mock-tickets" aria-label="Купити квитки"></a>
-    <a class="mockup-hotspot cta-buy" href="#mock-tickets" aria-label="Купити квитки"></a>
+    <a class="mockup-hotspot hero-ticket" href="#mock-tickets" aria-label="Купити квитки" onclick="jumpToSection('mock-tickets'); return false;"></a>
+    <a class="mockup-hotspot tickets-buy" href="#mock-tickets" aria-label="Купити квитки" onclick="jumpToSection('mock-tickets'); return false;"></a>
+    <a class="mockup-hotspot cta-buy" href="#mock-tickets" aria-label="Купити квитки" onclick="jumpToSection('mock-tickets'); return false;"></a>
   </div>
 
   <header class="header mobile-header" id="top">
