@@ -154,7 +154,7 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
 
 @media (min-width: 901px) {
   body { min-width: 901px; background: #161616; }
-  body > .header, body > main { display: none; }
+  body > .mobile-header, body > main { display: none; }
   .desktop-mockup {
     display: block;
     position: relative;
@@ -163,27 +163,30 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
     background: #161616;
   }
   .desktop-mockup > img { width: 100%; height: auto; }
+  .mockup-anchor { position: absolute; left: 0; width: 1px; height: 1px; scroll-margin-top: 70px; }
   .mockup-nav {
     position: absolute;
     z-index: 10;
-    top: 18px;
-    right: 6%;
+    top: 31px;
+    right: 3.5%;
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: clamp(14px, 1.8vw, 28px);
     min-height: 30px;
     color: #fff;
-    font: 800 9px var(--text);
+    font: 800 clamp(8px, .72vw, 11px) var(--text);
     text-transform: uppercase;
   }
-  .mockup-nav a { padding: 8px 0; }
-  .mockup-nav a:last-child {
-    min-height: 24px;
+  .mockup-nav a { padding: 8px 2px; white-space: nowrap; }
+  .mockup-nav a:hover { color: var(--yellow); }
+  .mockup-nav .mockup-buy {
+    min-height: 30px;
     display: grid;
     place-items: center;
-    padding: 0 10px;
+    padding: 0 12px;
     background: var(--yellow);
     color: #111;
+    clip-path: polygon(7px 0,100% 0,100% calc(100% - 7px),calc(100% - 7px) 100%,0 100%,0 7px);
   }
 }
 
