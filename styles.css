@@ -54,7 +54,7 @@ img { display: block; max-width: 100%; }
 .hero-info h1 { margin: 0 0 18px; font: 400 52px/.95 var(--display); text-transform: uppercase; }
 .hero-info strong { display: block; margin-top: 23px; font-size: 16px; }
 .hero-info span { display: block; margin: 4px 0 31px; font: 400 25px var(--display); }
-.yellow-button { min-width: 190px; min-height: 50px; display: inline-grid; place-items: center; background: var(--yellow); color: #101010; font-size: 14px; font-weight: 900; clip-path: polygon(0 0,100% 0,100% 78%,91% 100%,0 100%); transition: filter .18s, transform .18s; }
+.yellow-button { min-width: 190px; min-height: 50px; display: inline-grid; place-items: center; background: var(--yellow); color: #101010; font-size: 14px; font-weight: 900; border: 0; border-radius: 0; clip-path: polygon(0 0,100% 0,100% 76%,90% 100%,0 100%); transition: filter .18s, transform .18s; }
 .yellow-button:hover { filter: brightness(1.08); transform: translateY(-2px); }
 .hero-crowd { position: absolute; z-index: 1; right: -2%; bottom: 0; width: 66%; height: 620px; background: url("assets/hero-audience.jpg") center/cover no-repeat; mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 100%); }
 .hero-crowd-image { display: none; }
@@ -226,6 +226,7 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
   .nav a { width: 100%; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.09); }
   .nav a.active { color: var(--yellow); border-bottom-color: var(--yellow); }
   .nav-ticket { min-height: 44px; justify-items: start; margin-top: 20px; border: 0; padding-left: 16px; }
+  .yellow-button { min-width: 190px; clip-path: polygon(0 0,100% 0,100% 78%,91% 100%,0 100%); }
   .hero { min-height: 670px; }
   .hero-info { top: 112px; left: 24px; width: 280px; }
   .hero-info h1 { font-size: 42px; }
