@@ -53,7 +53,6 @@ img { display: block; max-width: 100%; }
 .hero-info span { display: block; margin: 4px 0 31px; font: 400 25px var(--display); }
 .yellow-button { min-width: 190px; min-height: 50px; display: inline-grid; place-items: center; background: var(--yellow); color: #101010; font-size: 14px; font-weight: 900; clip-path: polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px); transition: filter .18s, transform .18s; }
 .yellow-button:hover { filter: brightness(1.08); transform: translateY(-2px); }
-.hero-mark { position: absolute; z-index: 6; top: 218px; left: max(-20px, calc((100% - 1160px) / 2 - 35px)); width: 390px; filter: grayscale(1) invert(.9) sepia(.1) contrast(1.15); }
 .hero-crowd { position: absolute; z-index: 1; right: -2%; bottom: 0; width: 66%; height: 620px; background: url("assets/hero-audience.jpg") center/cover no-repeat; mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 100%); }
 .hero-crowd-image { display: none; }
 
@@ -149,8 +148,6 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
 .sponsor-grid { display: grid; grid-template-columns: repeat(6, 1fr); align-items: center; gap: 18px; min-height: 90px; text-align: center; font: 700 17px var(--display); }
 .sponsor-grid img { max-height: 62px; margin: auto; filter: brightness(0) invert(1); }
 .sponsor-grid .pmk { font-size: 26px; border: 1px solid #fff; border-radius: 50%; padding: 8px 3px; }
-.footer-mark { position: absolute; z-index: 1; bottom: -175px; left: 50%; width: 820px; transform: translateX(-50%); }
-.footer-mark img { width: 100%; filter: grayscale(1) invert(.82) sepia(.15) saturate(3) hue-rotate(350deg); }
 
 @media (max-width: 900px) {
   .header { width: calc(100% - 32px); height: 64px; }
@@ -164,7 +161,6 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
   .hero { min-height: 670px; }
   .hero-info { top: 112px; left: 24px; width: 280px; }
   .hero-info h1 { font-size: 42px; }
-  .hero-mark { top: 250px; left: -20px; width: 300px; }
   .hero-crowd { right: -38%; width: 118%; height: 500px; opacity: .72; }
   .about { min-height: 760px; grid-template-columns: 1fr; background: linear-gradient(150deg,var(--wine) 0 27%,var(--black) 27% 100%); }
   .about-title { align-self: start; padding: 55px 24px 20px; }
@@ -187,7 +183,6 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
   .hero-info { top: 105px; width: 260px; }
   .hero-info p { font-size: 10px; }
   .hero-info h1 { font-size: 36px; }
-  .hero-mark { top: 260px; width: 250px; }
   .hero-crowd { right: -60%; width: 155%; height: 420px; }
   .about { min-height: 820px; }
   .about-title { padding-top: 48px; }
@@ -213,5 +208,4 @@ address { display: grid; grid-template-columns: repeat(2, max-content) 1fr; gap:
   .socials { justify-self: start; margin-top: 8px; }
   .sponsor-grid { grid-template-columns: repeat(3, 1fr); min-height: 150px; }
   footer { min-height: 590px; }
-  .footer-mark { bottom: -105px; width: 520px; }
 }
