@@ -31,10 +31,22 @@
       if (window.history && window.history.replaceState) {
         window.history.replaceState(null, "", "#" + id);
       }
+      document.querySelectorAll(".mockup-nav a").forEach(function(link) {
+        link.classList.remove("active");
+      });
+      var activeMap = {
+        "mock-about": 0,
+        "mock-artists": 1,
+        "mock-program": 3,
+        "mock-tickets": 2,
+        "mock-contacts": 4
+      };
+      var activeLink = document.querySelectorAll(".mockup-nav a")[activeMap[id]];
+      if (activeLink) activeLink.classList.add("active");
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=90d5a63">
-  <script src="script.js?v=90d5a63" defer></script>
+  <link rel="stylesheet" href="styles.css?v=37049fb">
+  <script src="script.js?v=37049fb" defer></script>
 </head>
 <body>
   <div class="desktop-mockup">

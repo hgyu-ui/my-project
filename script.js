@@ -9,6 +9,8 @@ menuToggle?.addEventListener("click", () => {
 
 nav?.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", () => {
+    nav.querySelectorAll("a").forEach((item) => item.classList.remove("active"));
+    link.classList.add("active");
     menuToggle?.setAttribute("aria-expanded", "false");
     nav.classList.remove("open");
   });
